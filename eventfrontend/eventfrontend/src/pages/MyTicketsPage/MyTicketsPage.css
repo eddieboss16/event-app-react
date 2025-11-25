@@ -1,0 +1,163 @@
+.my-tickets-page {
+ 
+  margin: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #273146;
+}
+
+.tickets-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Default center alignment for smaller screens */
+  gap: 16px;
+}
+
+.ticket-card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  width: 100%; /* Full width on small screens */
+  max-width: 263px; /* Limit width for larger screens */
+  transition: transform 0.3s ease-in-out;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-image {
+  height: 120px; /* Compact image height */
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.ticket-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ticket-info {
+  margin-top: 12px;
+}
+
+.event-title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #34495e;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.event-price {
+  font-size: 0.9rem;
+  color: #e74c3c;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ticket-details p {
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  color: #7f8c8d;
+}
+
+.ticket-details .icon {
+  margin-right: 8px;
+}
+
+.icon.blue {
+  color: #3498db;
+}
+
+.icon.green {
+  color: #2ecc71;
+}
+
+.icon.red {
+  color: #e74c3c;
+}
+
+.ticket-card:hover {
+  transform: translateY(-6px); /* Subtle hover effect */
+}
+
+.loading, .no-tickets, .error {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+  .tickets-container {
+    justify-content: center; /* Center cards on smaller screens */
+  }
+
+  .ticket-card {
+    width: 100%;
+    max-width: 300px; /* Allow cards to expand but not too large on tablets */
+  }
+
+  .ticket-image {
+    height: 100px; /* Reduce image size on tablets */
+  }
+
+  .event-title {
+    font-size: 0.95rem;
+  }
+
+  .event-price {
+    font-size: 0.9rem;
+  }
+
+  .ticket-details p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tickets-container {
+    justify-content: center; /* Center cards on mobile screens */
+  }
+
+  .ticket-card {
+    width: 100%; /* Full width on small screens */
+    max-width: 90%; /* Slight padding on smaller screens */
+  }
+
+  .ticket-image {
+    height: 90px; /* Reduce image size on mobile */
+  }
+
+  .event-title {
+    font-size: 0.85rem;
+  }
+
+  .event-price {
+    font-size: 0.85rem;
+  }
+
+  .ticket-details p {
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tickets-container {
+    justify-content: flex-start; /* Align cards to the left on larger screens */
+  }
+}

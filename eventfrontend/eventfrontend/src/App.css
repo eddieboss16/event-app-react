@@ -1,0 +1,20 @@
+/* Reset margin and padding for body and html */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure body stretches to full height and width */
+body, html {
+  width: 100%;
+  height: 100%;
+}
+
+/* Remove any default margins or padding */
+body {
+  margin: 0;
+  padding: 0;
+}

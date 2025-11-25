@@ -1,0 +1,58 @@
+.filter-category-container {
+  display: flex;
+  overflow-x: auto; /* Allow horizontal scrolling */
+  white-space: nowrap; /* Prevent wrapping of buttons */
+  padding: 5px 0;
+  background-color: #fff; /* Background color for the container */
+  scrollbar-width: none; /* Completely hide the scrollbar in Firefox */
+}
+
+/* For WebKit-based browsers (Chrome, Edge, Safari) */
+.filter-category-container::-webkit-scrollbar {
+  height: 2px; /* Extremely thin scrollbar height */
+  background: transparent; /* Fully transparent background */
+}
+
+.filter-category-container::-webkit-scrollbar-thumb {
+  background: transparent; /* Fully transparent scrollbar thumb */
+  border-radius: 10px; /* Rounded edges (if visible) */
+}
+
+.filter-category-container::-webkit-scrollbar-track {
+  background: transparent; /* Fully transparent scrollbar track */
+}
+
+  .filter-button {
+    display: inline-block; /* Allow buttons to be in a row */
+    padding: 10px 20px; /* Adjust padding for button size */
+    font-size: 14px; /* Font size */
+    border: none;
+    border-radius: 0; /* No border radius */
+    background-color: #f0f0f0; /* Light gray background */
+    color:black;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+    margin-right: 1px; /* Space between buttons */
+    text-transform: capitalize; /* Capitalize text */
+  }
+  
+  /* Remove hover effect color change */
+  .filter-button:hover {
+    background-color: #e0e0e0; /* Slightly darker gray for hover */
+    color: orange; /* Darker gray text color on hover */
+  }
+
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .filter-category-container {
+      padding: 5px 0; /* Adjust padding for smaller screens */
+    }
+  
+    .filter-button {
+      padding: 8px 15px; /* Smaller padding for compact screens */
+      font-size: 12px; /* Smaller font size */
+      margin-right: 3px; /* Less margin between buttons */
+    }
+  }
+  

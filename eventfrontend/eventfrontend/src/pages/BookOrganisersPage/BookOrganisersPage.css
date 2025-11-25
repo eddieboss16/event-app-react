@@ -1,0 +1,78 @@
+/* BookOrganisersPage.css */
+.organisers-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #273146;
+}
+
+.organisers-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.organiser-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    padding: 10px; /* Reduced padding */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.organiser-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.organiser-image {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+  /* Reduced margin */
+}
+
+.organiser-info {
+    color: #444;
+}
+
+.organiser-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px; /* Reduced margin */
+}
+
+.organiser-about {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.organiser-contact {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #222;
+    font-weight: bold;
+}
+
+.whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1.1rem;
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp-icon {
+    margin-right: 8px;
+    font-size: 1.6rem; /* Slightly increased for visibility */
+}

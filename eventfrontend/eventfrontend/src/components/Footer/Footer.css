@@ -1,0 +1,95 @@
+/* Footer Styles */
+.footer {
+    background-color: black; /* Black background */
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    width: 100%; /* Ensure footer stretches full width */
+    box-sizing: border-box;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-logo {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #fff;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .footer-links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .footer-links span {
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-links span:hover {
+    color: #fbbf24; /* Golden color on hover */
+  }
+  
+  .footer-social {
+    display: flex;
+    gap: 20px;
+    font-size: 1.5rem;
+    color: #fff;
+  }
+  
+  .footer-social span {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .footer-social span:hover {
+    transform: scale(1.2); /* Scale up icons on hover */
+    color: #fbbf24; /* Golden color on hover */
+  }
+  
+  .footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #d1d5db; /* Lighter text color */
+  }
+  
+  .footer-bottom p {
+    margin: 0;
+  }
+  
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .footer-logo {
+      margin-bottom: 10px;
+    }
+  
+    .footer-links {
+      margin-bottom: 10px;
+    }
+  
+    .footer-social {
+      font-size: 1.8rem;
+    }
+  }
+  

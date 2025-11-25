@@ -1,0 +1,109 @@
+/* Login.css */
+
+/* Set a background gradient for the login page */
+.login-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(to right, #FF6F20, #FFC107);
+}
+
+/* Styling the login container */
+.login-form {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Header styling */
+.login-page h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* Styling for form groups */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+/* Label styling */
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input field styling */
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+/* Focus effect on input fields */
+.form-group input:focus {
+    border-color: #FF6F20;
+    outline: none;
+}
+
+/* Submit button styling */
+.submit-button {
+    width: 100%;
+    padding: 0.8rem;
+    background: #FF6F20;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* Hover effect on button */
+.submit-button:hover {
+    background: #CC5A15; /* Darker shade of orange for hover */
+}
+
+/* Link styling */
+p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Link hover effect */
+p a {
+    color: #FF6F20; /* Link color matches theme */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+p a:hover {
+    color: #CC5A15; /* Darker shade on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .login-page {
+        padding: 1rem;
+    }
+
+    .login-form {
+        padding: 1.5rem;
+    }
+
+    .submit-button {
+        padding: 0.6rem;
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,289 @@
+/* General Styles */
+/* General Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  background-image: url('https://cdn.pixabay.com/photo/2025/07/21/18/51/international-9726929_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  flex-direction: column;
+  padding: 20px; /* Add padding for smaller screens */
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Stronger tint effect */
+  z-index: 1;
+}
+
+/* Hero Text */
+.hero-text {
+  position: relative;
+  z-index: 2; /* Ensure the text stays on top */
+  max-width: 90%; /* Ensures the text fits on smaller screens */
+}
+
+.hero-intro {
+  font-size: 1.2rem;
+  color: white;
+  font-weight: 400;
+}
+
+.hero-main {
+  font-size: 6rem;
+  color: white;
+  font-weight: 700;
+}
+
+.hero-dynamic {
+  font-size: 5rem;
+  color: white;
+  font-weight: 700;
+}
+
+.hero-dynamic span {
+  color: orange;
+}
+
+/* Media Queries for Hero Section */
+@media (max-width: 1024px) {
+  .hero-main {
+    font-size: 4rem; /* Scale down text on medium screens */
+  }
+
+  .hero-dynamic {
+    font-size: 3rem;
+  }
+
+  .hero-section::before {
+    background: rgba(0, 0, 0, 0.4); /* Lighter tint for medium screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 70vh; /* Adjust height for smaller devices */
+  }
+
+  .hero-main {
+    font-size: 3rem; /* Smaller headline on tablets */
+  }
+
+  .hero-dynamic {
+    font-size: 2.5rem;
+  }
+
+  .hero-intro {
+    font-size: 1rem; /* Scale down the intro text */
+  }
+
+  .hero-section::before {
+    background: rgba(0, 0, 0, 0.3); /* Lighter tint for tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 40vh; /* Adjust height for mobile */
+    padding: 15px; /* Add padding for better spacing */
+  }
+
+  .hero-main {
+    font-size: 2rem; /* Smaller headline on mobile */
+  }
+
+  .hero-dynamic {
+    font-size: 1.8rem;
+  }
+
+  .hero-intro {
+    font-size: 0.9rem; /* Scale down intro text */
+  }
+
+  .hero-section::before {
+    background: rgba(0, 0, 0, 0.5); /* Lighter tint for mobile */
+  }
+}
+
+/* Additional Responsive Adjustments */
+@media (max-width: 320px) {
+  .hero-main {
+    font-size: 1.5rem; /* Adjust for very small screens */
+  }
+
+  .hero-dynamic {
+    font-size: 1.3rem;
+  }
+
+  .hero-intro {
+    font-size: 0.8rem; /* Further scale intro text */
+  }
+
+  .hero-section::before {
+    background: rgba(0, 0, 0, 0.5); /* Very light tint for small screens */
+  }
+}
+
+.home-page {
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.event-section {
+  margin-bottom: 40px;
+}
+
+.event-section h1 {
+  text-align: center;
+  color: rgb(52, 44, 44);
+  margin: 5px 0; /* Reduced margin */
+  font-size: 1.5rem; /* Reduced font size */
+}
+
+
+/* Event Grid */
+.event-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Align items to the left */
+  gap: 20px; /* Gap between cards */
+}
+
+/* Event Card */
+.event-card {
+  background-color: white;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  width: calc(25% - 20px); /* 4 cards per row with spacing */
+  margin: 10px 0; /* Vertical spacing between rows */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 350px; /* Adjusted card height to ensure visibility of all content */
+  display: flex;
+  flex-direction: column; /* Make sure content stacks vertically */
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Event Card Image */
+.event-card-image {
+  width:100%;
+  height: 153px; /* Increased image height */
+  object-fit: cover;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.event-card-placeholder {
+  height: 160px; /* Matches image height */
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+}
+
+/* Event Card Content */
+.event-card-content {
+  padding: 10px;
+  flex-grow: 1; /* Allow content area to take up available space */
+}
+
+.event-card-title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.event-card-detail {
+  display: flex;
+  align-items: center;
+  font-size:1rem;
+  color: #4a5568;
+  margin-bottom: 6px;
+}
+
+.event-card-icon {
+  margin-right: 6px;
+  font-size: 0.8rem;
+}
+
+.event-card-icon-blue {
+  color: #3b82f6;
+}
+
+.event-card-icon-green {
+  color: #10b981;
+}
+
+.event-card-icon-red {
+  color: #ef4444;
+}
+
+/* Button */
+.event-card-button {
+  width: 100%;
+  padding: 12px; /* Increased button padding */
+  background: linear-gradient(to right, #9fec48, #db2777);
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem; /* Slightly larger button font size */
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.event-card-button:hover {
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .event-card {
+    width: calc(50% - 20px); /* 2 cards per row */
+    height: 320px; /* Adjusted height on tablets */
+  }
+
+  .event-card-image {
+    height: 140px; /* Adjust image height on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .event-card {
+    width: 90%; /* Full width on small screens */
+    height: 320px; /* Adjusted height on small screens */
+    margin: 0 auto; /* This centers the card horizontally */
+    display: block; /* Ensures the card behaves as a block element */
+  }
+  
+
+  .event-card-image {
+    height: 124px; /* Adjust image height on small screens */
+  }
+}
+
+

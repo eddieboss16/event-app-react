@@ -1,0 +1,124 @@
+/* Reset CSS */
+* {
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  box-sizing: border-box; /* Ensure padding and border are included in element's total width and height */
+}
+
+/* Body styles */
+body {
+  font-family: Arial, sans-serif; /* Default font */
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #1a1a1a; /* Dark background color */
+  padding: 10px 0; /* Remove horizontal padding */
+  width: 100%; /* Ensure full viewport width */
+  position: relative; /* Keep in normal document flow */
+  left: 0; /* Align left */
+  margin-bottom: -20px;
+}
+
+/* Navbar container */
+.navbar-container {
+  display: flex;
+  align-items: center; /* Center items vertically */
+  justify-content: space-between; /* Space out brand and links */
+  padding: 0 20px; /* Add horizontal padding to container for spacing */
+  width: 100%; /* Ensure full width of the container */
+}
+
+/* Brand styles */
+.navbar-brand a {
+  color:orange;
+  text-decoration: none; /* Remove underline */
+  font-weight: bold; /* Make the text bold */
+  transition: color 0.3s ease, transform 0.3s ease; /* Smooth color transition on hover */
+  font-size: 24px; /* Slightly larger font size */
+}
+
+/* Hover effect for brand */
+.navbar-brand a:hover {
+  color: #fd629a; /* Darker pink on hover */
+  transform: scale(1.05); /* Slight scale effect on hover */
+}
+
+/* Navbar links */
+.navbar-links {
+  display: flex;
+  gap: 40px; /* Reduced space between links */
+  margin-left: 0; /* No negative margin to pull left */
+}
+
+.navbar-links a {
+  color: #f8f9fa; /* Link color */
+  text-decoration: none; /* Remove underline */
+  font-size: 18px; /* Adjusted font size for better fit */
+  transition: color 0.3s, border-bottom 0.3s; /* Smooth transition */
+  padding-bottom: 5px; /* Padding at the bottom */
+  border-bottom: 2px solid transparent; /* Border for hover effect */
+}
+
+/* Hover effect for links */
+.navbar-links a:hover {
+  color: #d8cdd0; /* Hover color */
+  border-bottom: 2px solid orange; /* Border color on hover */
+}
+
+/* Margin on the last link to prevent it from touching the edge */
+.navbar-links a:last-child {
+  margin-right: 35px; /* Space between the last link and the edge */
+}
+
+/* Toggle button styles */
+.navbar-toggle {
+  display: none; /* Hide toggle button by default */
+  background: none; /* Remove default background */
+  border: none; /* Remove default border */
+  color: #f8f9fa; /* Color for the toggle button */
+  font-size: 26px; /* Font size for toggle icon */
+  cursor: pointer; /* Pointer cursor for button */
+  position: absolute; /* Position toggle button */
+  right: 20px; /* Align right */
+  top: 15px; /* Align top */
+  border-radius: 50%; /* Round toggle button */
+  padding: 10px; /* Padding for the button */
+  transition: background-color 0.3s ease; /* Transition effect for hover */
+}
+
+/* Hover effect for toggle button */
+.navbar-toggle:hover {
+  background-color: rgba(255, 122, 162, 0.3); /* Light background on hover */
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .navbar-container {
+      flex-direction: column; /* Stack items vertically */
+      align-items: flex-start; /* Align items to the start */
+  }
+
+  .navbar-links {
+      display: none; /* Hide links by default */
+      flex-direction: column; /* Stack links vertically */
+      width: 100%; /* Full width */
+      margin-top: 10px; /* Space above links */
+      padding: 20px; /* Padding around links */
+      background-color: #1a1a1a; /* Background color for dropdown */
+      border-radius: 10px; /* Rounded corners for dropdown */
+  }
+
+  .navbar-links.active {
+      display: flex; /* Show links when active */
+  }
+
+  .navbar-brand {
+      margin-bottom: 10px; /* Space below brand */
+  }
+
+  .navbar-toggle {
+      display: block; /* Show toggle button */
+  }
+  
+}

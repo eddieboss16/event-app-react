@@ -1,0 +1,93 @@
+/* Card Positioning */
+.contact-us-card {
+    position: fixed;
+    top: 99px;  /* 50px from the top of the page */
+    left: 50%;  /* Center the card horizontally by default */
+    transform: translateX(-50%);  /* Center the card horizontally */
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    width: 270px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: slideDown 0.5s ease-out;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #4CAF50; /* Green background */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Card Content */
+.card-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Logo inside the Card (aligned to the left) */
+.etze-logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: orange;
+    position: absolute;
+    left: 10px;  /* Align logo to the left */
+    top: 10px;   /* Keep logo at the top */
+}
+
+/* Title (Centered) */
+.contact-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: navy;
+    margin: 50px 0 15px 0;
+}
+
+/* Phone Icon */
+.phone-icon {
+    font-size: 30px;
+    margin-right: 10px;
+    color: #4CAF50;
+}
+
+/* Contact Info */
+.contact-info {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Slide-down animation */
+@keyframes slideDown {
+    from {
+        top: -100px;
+        opacity: 0;
+    }
+    to {
+        top: 50px;
+        opacity: 1;
+    }
+}
+
+/* Media query for large screens (above 1024px) */
+@media (min-width: 1024px) {
+    .contact-us-card {
+        left: 85%;  /* Move the card to 70% from the left on large screens */
+        transform: translateX(-70%);  /* Adjust to align the card at 70% */
+    }
+}
